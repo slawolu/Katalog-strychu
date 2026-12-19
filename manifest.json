@@ -1,0 +1,14 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Katalog strychu",
+  "orientation": "any",
+  "scope": "/Katalog-strychu/",
+  "short_name": "Strych",
+  "start_url": "/Katalog-strychu/",
+  "theme_color": "#ffffff",
+  "id": "Katalog-strychu",
+  "description": "Katalog rzeczy i pudeł na strychu ze zdjęciami. Aby łatwiej było odnaleźć",
+  "lang": "pl"
+}
